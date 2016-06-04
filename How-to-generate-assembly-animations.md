@@ -17,7 +17,7 @@ We use Mac OS to record this videos, if you use other OS you should come up with
 
 * The X, Y, Z axes should be out of the recording area
 
-Trim the video (Edit > Trim)
+Trim the video (Edit > Trim). About one second unassembled, three seconds assembled at the beginning and end.
 
 The videos are recorded with the "Screen Recording" Quicktime feature.
 
