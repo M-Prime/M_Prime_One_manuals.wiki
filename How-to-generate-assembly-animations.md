@@ -9,10 +9,15 @@
     * The assembly should be completely disassembled in the beginning (click on the Forward button of the Exploded view module) and the camera centered on the fully exploded components (View > Standard Views > Fit all)
     * Perspective is axonometric (View > Standard Views > Axonometric) by default, but any other view of the part can be used to show assembly details.
     * Hide all the non-relevant or still not assembled components.
+    * Hide all trajectories (Toggle trajectory visibility)
 
 # Recording the video
 
 We use Mac OS to record this videos, if you use other OS you should come up with your own steps.
+
+* The X, Y, Z axes should be out of the recording area
+
+Trim the video (Edit > Trim)
 
 The videos are recorded with the "Screen Recording" Quicktime feature.
 
