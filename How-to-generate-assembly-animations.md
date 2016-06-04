@@ -23,7 +23,7 @@ The videos are recorded with the "Screen Recording" Quicktime feature.
 
 ## Converting to gif
 
-https://gist.github.com/dergachev/4627207
+https://github.com/dergachev/screengif
 
 ## Storing the video in the repository
 
