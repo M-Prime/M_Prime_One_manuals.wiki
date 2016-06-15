@@ -13,6 +13,20 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/1_sa_z_motor.gif)
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/2_sa_z_motor.gif)
+
 ## `sa_x_motor` - X motor subassembly
+
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/1_sa_x_motor.gif)
+
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/2_sa_x_motor.gif)
+
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/3_sa_x_motor.gif)
+
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/4_sa_x_motor.gif)
+
+![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/5_sa_x_motor.gif)
+
+
+
 
 ## `ia_1`- Main structure
