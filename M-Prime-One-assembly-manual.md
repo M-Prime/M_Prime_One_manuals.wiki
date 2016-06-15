@@ -26,7 +26,19 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 
 ![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/5_sa_x_motor.gif)
 
+## `sa_yz_carriage` - YZ carriage subassembly
 
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/1_sa_yz_carriage.gif)
+
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/2_sa_yz_carriage.gif)
+
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/3_sa_yz_carriage.gif)
+
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/4_sa_yz_carriage.gif)
+
+![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/5_sa_yz_carriage.gif)
+
+![Step 6](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/6_sa_yz_carriage.gif)
 
 
 ## `ia_1`- Main structure
