@@ -23,7 +23,15 @@ The videos are recorded with the "Screen Recording" Quicktime feature.
 
 ## Converting to gif
 
-https://github.com/dergachev/screengif
+Use screengif (https://github.com/dergachev/screengif).
+
+* Image width: 800px
+* Framerate: 5fps (default)
+
+Example:
+
+    screengif -w 800 --input 2_sa_z_motor.mov --output 2_sa_z_motor.gif
+
 
 ## Storing the video in the repository
 
