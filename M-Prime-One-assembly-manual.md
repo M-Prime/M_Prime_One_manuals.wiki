@@ -42,3 +42,17 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 
 
 ## `ia_1`- Main structure
+
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/1_ia_1.gif)
+
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/2_ia_1.gif)
+
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/3_ia_1.gif)
+
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/4_ia_1.gif)
+
+![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/5_ia_1.gif)
+
+![Step 6](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/6_ia_1.gif)
+
+![Step 7](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/7_ia_1.gif)
