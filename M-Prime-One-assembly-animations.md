@@ -57,6 +57,6 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 
 ## `sa_printer_head`- Printer head
 
-![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/1_sa_printer_head.gif)
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/1_sa_printer_head.gif)
 
-![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/2_sa_printer_head.gif)
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/2_sa_printer_head.gif)
