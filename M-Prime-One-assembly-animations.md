@@ -1,4 +1,4 @@
-# M Prime One assembly manual
+# M Prime One assembly animations
 
 ## Assembly tree
 
@@ -56,3 +56,9 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 ![Step 6](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/6_ia_1.gif)
 
 ![Step 7](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/7_ia_1.gif)
+
+## `sa_printer_head`- Printer head
+
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/1_sa_printer_head.gif)
+
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/2_sa_printer_head.gif)
