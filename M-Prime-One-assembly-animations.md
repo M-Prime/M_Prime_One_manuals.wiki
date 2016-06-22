@@ -55,7 +55,7 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 
 ![Step 7](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/7_ia_1.gif)
 
-## `sa_printer_head`- Printer head
+## `sa_printer_head`- Printer head subassembly
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/1_sa_printer_head.gif)
 
@@ -92,4 +92,15 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 ![Step 4.3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_3.gif)
 
 ![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/5_ia_3.gif)
+
+## `sa_ptsone`- PTSone extruder subassembly
+
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/1_sa_ptsone.gif)
+
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/2_sa_ptsone.gif)
+
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/3_sa_ptsone.gif)
+
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/4_sa_ptsone.gif)
+
 
