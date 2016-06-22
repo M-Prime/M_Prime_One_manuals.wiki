@@ -77,5 +77,19 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 
 ![Step 4.4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/4_ia_2_4.gif)
 
+## `ia_3`- X axis
 
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/1_ia_3.gif)
+
+![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/2_ia_3.gif)
+
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/3_ia_3.gif)
+
+![Step 4.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_1.gif)
+
+![Step 4.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_2.gif)
+
+![Step 4.3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_3.gif)
+
+![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/5_ia_3.gif)
 
