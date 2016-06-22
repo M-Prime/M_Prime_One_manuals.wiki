@@ -103,4 +103,6 @@ The assembly tree represents the sequence of steps and subassemblies that you wi
 
 ![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/4_sa_ptsone.gif)
 
+## `ia_4`- Attaching the extruder to the printer
 
+![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_4/steps/1_ia_4.gif)
