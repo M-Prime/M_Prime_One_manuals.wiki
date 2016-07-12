@@ -27,21 +27,21 @@ Assemble the bearings that will guide the X axis timing belt.
 * First, place the M3x20 screws from the lower side of the X motor holder.
 * Then, place two M3 washers, two 623ZZ ball bearings, one M3 washer and one M3 nut in each bolt. Tighten the nut to secure the bearings.
 
-![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/2_sa_x_motor.gif)
+![Step 2.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/2_sa_x_motor.gif)
 
-![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/3_sa_x_motor.gif)
+![Step 2.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/3_sa_x_motor.gif)
 
 ### Step 3. Bolt motor
 
 Bolt the motor to the printed part using 4 M3x10 bolts. Attach the belt pulley to the motor shaft using the 2 setscrews. One of the setscrews should be tightened against the shaft flat surface so the pulley won’t move.
 
-![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/4_sa_x_motor.gif)
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/4_sa_x_motor.gif)
 
 ### Step 4. Endstop
 
 Attach the endstop to its holder using two M3x20 bolts and two M3 nuts.
 
-![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/5_sa_x_motor.gif)
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/5_sa_x_motor.gif)
 
 ## `sa_yz_carriage` - YZ carriage subassembly
 
