@@ -181,11 +181,31 @@ Place the X axis timing belt using the images below as a reference:
 
 ## X axis
 
+### Step 1. Smooth rods
+
+Put the X axis smooth rods (300mm, medium length, the only remaining rods) into the carriage linear bearings.
+
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/1_ia_3.gif)
+
+### Step 2. Axis ends
+
+Place the X axis end printed parts into place and secure it to the smooth rods using two M3x20 bolts and two nuts for each one.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/2_ia_3.gif)
 
+### Step 3. Magnets
+
+Place the magnets in its holes and bolt them to their M5 nuts.
+
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/3_ia_3.gif)
+
+### Step 4. Belt
+
+Place the X axis timing belt using the images below as a reference:
+
+* Start by fastening the belt to one of the axis ends, putting the belt into the two serrated belt holders.
+* Put the belt around the pulley and hold in place by the guides.
+* Pull to tight the belt a bit and place it the opposite axis end, into it’s serrated belt holder. If the belt teeth don’t slip on the pulley and the axis doesn’t move when the pulley is blocked the tension is enough, too much tension can make the axis too hard to move.
 
 ![Step 4.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_1.gif)
 
@@ -193,9 +213,13 @@ Place the X axis timing belt using the images below as a reference:
 
 ![Step 4.3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_3.gif)
 
+### Step 5. Printing surface
+
+Put the printing surface in place, held by the magnets.
+
 ![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/5_ia_3.gif)
 
-## `sa_ptsone`- PTSone extruder subassembly
+## PTSone extruder subassembly
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/1_sa_ptsone.gif)
 
