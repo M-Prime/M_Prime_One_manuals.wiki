@@ -81,23 +81,51 @@ Attach the endstop to it’s holder using two M3x10 bolts and two M3 nuts.
 ![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/6_sa_yz_carriage.gif)
 
 
-## `ia_1`- Main structure
+## Main structure
+
+### Step 1. Z motor subassembly
+
+Attach the Z motor subassembly to the frame using two M3x20 bolts with washers and nuts.
+
+Take into account that the rectangular window cutted in the frame (used to pass wires through the frame) must be on the right side of the frame when you see the printer from the front (the Z motor is in the back of the printer).
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/1_ia_1.gif)
 
-![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/2_ia_1.gif)
+### Step 2. X motor subassembly
 
-![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/3_ia_1.gif)
+Attach the X motor holder subassembly to the frame. First, place 4 M3 nuts in the Z motor holder printed part holes. Then, bolt the X motor subassembly with 4 M3x20 bolts.
 
-![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/4_ia_1.gif)
+![Step 2.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/2_ia_1.gif)
 
-![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/5_ia_1.gif)
+![Step 2.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/3_ia_1.gif)
 
-![Step 6](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/6_ia_1.gif)
+### Step 3. Smooth rods
 
-![Step 7](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/7_ia_1.gif)
+Place the Z smooth rods (the longest, 365mm long) in their holders in the Z motor holder printed parts.
 
-## `sa_printer_head`- Printer head subassembly
+Secure the smooth rod using two M3x20 bolts and two M3 nuts.
+
+Place the lower smooth rod holders. For each smooth rod holder, one M3x20 bolt and M3 nut hold the smooth rod in place and two M3x20 bolts with washers and nuts attach it to the frame.
+
+![Step 3.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/4_ia_1.gif)
+
+![Step 3.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/5_ia_1.gif)
+
+### Step 4. YZ motor subassembly
+
+Use the shaft coupler to connect the threaded rod with the Z motor shaft. A small gap should be kept between the threaded rod and the shaft.
+
+Place the nylon nut in the threaded rod and put the YZ carriage subassembly in place, making the nut fit in its hole. Don’t use glue to hold the nut in place, the printer works fine without it and being able to move the carriage (and full Y axis) makes using and servicing the machine easier.
+
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/6_ia_1.gif)
+
+### Step 5. Rod holders
+
+Place the upper smooth rod holders. For each smooth rod holder, one M3x20 bolt and M3 nut hold the smooth rod in place and two M3x20 bolts with washers and nuts attach it to the frame.
+
+![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/7_ia_1.gif)
+
+## Printer head subassembly
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/1_sa_printer_head.gif)
 
