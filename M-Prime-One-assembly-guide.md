@@ -1,6 +1,14 @@
 ## `sa_z_motor` - Z motor subassembly
 
+### Step 1. Motor
+
+Bolt the motor to the Z motor holder printed part using 4 M3x10 (short) bolts.
+
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/1_sa_z_motor.gif)
+
+### Step 2. Electronics holder
+
+Bolt the electronic board holders to the X motor holder using 4 M3x20 (long) bolts.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/2_sa_z_motor.gif)
 
