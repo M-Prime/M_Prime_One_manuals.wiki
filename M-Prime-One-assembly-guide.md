@@ -1,5 +1,3 @@
-# M Prime One assembly guide
-
 ## `sa_z_motor` - Z motor subassembly
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/1_sa_z_motor.gif)
