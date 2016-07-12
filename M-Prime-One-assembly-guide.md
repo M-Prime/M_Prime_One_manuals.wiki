@@ -250,6 +250,8 @@ Bolt the setscrew using to adjust the extruder grip and the fitting for the hote
 
 ## Attaching the extruder to the printer
 
+### Attach extruder to the frame
+
 Attach the extruder to the frame using the M4 bolts and washers. You have finished the assembly of your M Prime One!
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_4/steps/1_ia_4.gif)
