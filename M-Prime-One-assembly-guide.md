@@ -143,13 +143,33 @@ Secure the hotend using the probe holder and bolt it in place with two M3x20 bol
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/2_sa_printer_head.gif)
 
-## `ia_2`- Y axis
+## Y axis
+
+### Step 1. Smooth rods
+
+Put the Y axis smooth rods (280mm, the shortest) into the carriage linear bearings.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/1_ia_2.gif)
 
+### Step 2. Rear Y axis
+
+Place the Y axis rear end printed part in place. Secure it to the smooth rods with two M3x20 bolts and two nuts.
+
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/2_ia_2.gif)
 
+### Step 3. Printer head
+
+Secure the printer head subassembly to the smooth rods using two M3x20 bolts and two nuts.
+
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/3_ia_2.gif)
+
+### Step 4. Belt
+
+Place the X axis timing belt using the images below as a reference:
+
+* Start by fastening the belt to the printer head using a zip tie.
+* Put the belt around the pulley and hold in place by the guides.
+* Pull to tight the belt a bit and place it in it’s serrated holder in the rear end printed part. If the belt teeth don’t slip on the pulley and the axis doesn’t move when the pulley is blocked the tension is enough, too much tension can make the axis too hard to move.
 
 ![Step 4.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/4_ia_2_1.gif)
 
@@ -159,7 +179,7 @@ Secure the hotend using the probe holder and bolt it in place with two M3x20 bol
 
 ![Step 4.4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/4_ia_2_4.gif)
 
-## `ia_3`- X axis
+## X axis
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/1_ia_3.gif)
 
