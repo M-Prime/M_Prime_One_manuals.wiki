@@ -1,4 +1,4 @@
-## `sa_z_motor` - Z motor subassembly
+## Z motor subassembly
 
 ### Step 1. Motor
 
@@ -12,7 +12,7 @@ Bolt the electronic board holders to the X motor holder using 4 M3x20 (long) bol
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/2_sa_z_motor.gif)
 
-## `sa_x_motor` - X motor subassembly
+## X motor subassembly
 
 ### Step 1. Linear bearings
 
@@ -43,17 +43,34 @@ Attach the endstop to its holder using two M3x20 bolts and two M3 nuts.
 
 ![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/5_sa_x_motor.gif)
 
-## `sa_yz_carriage` - YZ carriage subassembly
+## YZ carriage subassembly
+
+### Step 1. Linear bearings
+
+Attach 4 LM8UU linear bearings to the X motor holder printed part using 8 zip ties.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/1_sa_yz_carriage.gif)
 
-![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/2_sa_yz_carriage.gif)
+### Step 2. Belt bearings
 
-![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/3_sa_yz_carriage.gif)
+Assemble the bearings that will guide the X axis timing belt.
 
-![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/4_sa_yz_carriage.gif)
+* First, place the M3x20 screws from the lower side of the X motor holder.
+* Then, place two M3 washers, two 623ZZ ball bearings, one M3 washer and one M3 nut in each bolt. Tighten the nut to secure the bearings.
 
-![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/5_sa_yz_carriage.gif)
+![Step 2.1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/2_sa_yz_carriage.gif)
+
+![Step 2.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/3_sa_yz_carriage.gif)
+
+### Step 3. Y linear bearings
+
+![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/4_sa_yz_carriage.gif)
+
+### Step 4. Motor and belt pulleys
+
+![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/5_sa_yz_carriage.gif)
+
+### Step 5. Endstop
 
 ![Step 6](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/6_sa_yz_carriage.gif)
 
