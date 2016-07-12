@@ -221,14 +221,35 @@ Put the printing surface in place, held by the magnets.
 
 ## PTSone extruder subassembly
 
+### Step 1. Drive gear
+
+Put the drive gear in the motor shaft and secure it using the two setscrews.
+
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/1_sa_ptsone.gif)
+
+### Step 2. Extruder body
+
+Bolt the extruder body to the motor using two M3x20 bolts with two washers and one M3x10 bolt.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/2_sa_ptsone.gif)
 
+### Step 3. Extruder arm
+
+Assemble the extruder arm and bolt it to the motor.
+
+* The ball bearing is attached to the extruder arm with one M4x10 bolt.
+* The extruder arm is attached to the motor with one M3x14 bolt, and you have to place two M3 washers to help the arm rotate.
+
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/3_sa_ptsone.gif)
+
+### Step 4. Fitting and setscrew
+
+Bolt the setscrew using to adjust the extruder grip and the fitting for the hotend tube.
 
 ![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/4_sa_ptsone.gif)
 
-## `ia_4`- Attaching the extruder to the printer
+## Attaching the extruder to the printer
+
+Attach the extruder to the frame using the M4 bolts and washers. You have finished the assembly of your M Prime One!
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_4/steps/1_ia_4.gif)
