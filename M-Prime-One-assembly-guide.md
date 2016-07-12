@@ -1,12 +1,12 @@
 ## Z motor subassembly
 
-### Step 1. Motor
+### Motor
 
 Bolt the motor to the Z motor holder printed part using 4 M3x10 (short) bolts.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_z_motor/steps/1_sa_z_motor.gif)
 
-### Step 2. Electronics holder
+### Electronics holder
 
 Bolt the electronic board holders to the X motor holder using 4 M3x20 (long) bolts.
 
@@ -14,13 +14,13 @@ Bolt the electronic board holders to the X motor holder using 4 M3x20 (long) bol
 
 ## X motor subassembly
 
-### Step 1. Linear bearings
+### Linear bearings
 
 Attach 4 LM8UU linear bearings to the X motor holder printed part using 8 zip ties.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/1_sa_x_motor.gif)
 
-### Step 2. Belt bearings
+### Belt bearings
 
 Assemble the bearings that will guide the X axis timing belt.
 
@@ -31,13 +31,13 @@ Assemble the bearings that will guide the X axis timing belt.
 
 ![Step 2.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/3_sa_x_motor.gif)
 
-### Step 3. Bolt motor
+### Bolt motor
 
 Bolt the motor to the printed part using 4 M3x10 bolts. Attach the belt pulley to the motor shaft using the 2 setscrews. One of the setscrews should be tightened against the shaft flat surface so the pulley won’t move.
 
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_x_motor/steps/4_sa_x_motor.gif)
 
-### Step 4. Endstop
+### Endstop
 
 Attach the endstop to its holder using two M3x20 bolts and two M3 nuts.
 
@@ -45,13 +45,13 @@ Attach the endstop to its holder using two M3x20 bolts and two M3 nuts.
 
 ## YZ carriage subassembly
 
-### Step 1. Linear bearings
+### Linear bearings
 
 Attach 4 LM8UU linear bearings to the X motor holder printed part using 8 zip ties.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/1_sa_yz_carriage.gif)
 
-### Step 2. Belt bearings
+### Belt bearings
 
 Assemble the bearings that will guide the X axis timing belt.
 
@@ -62,19 +62,19 @@ Assemble the bearings that will guide the X axis timing belt.
 
 ![Step 2.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/3_sa_yz_carriage.gif)
 
-### Step 3. Y linear bearings
+### Y linear bearings
 
 Attach the 4 horizontal LM8UU linear bearings to the carriage using 6 zip ties.
 
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/4_sa_yz_carriage.gif)
 
-### Step 4. Motor and belt pulleys
+### Motor and belt pulleys
 
 Bolt the motor to the printed part using 4 M3x10 bolts. Attach the belt pulley to the motor shaft using the 2 setscrews. One of the setscrews should be tightened against the shaft flat surface so the pulley won’t move.
 
 ![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/5_sa_yz_carriage.gif)
 
-### Step 5. Endstop
+### Endstop
 
 Attach the endstop to it’s holder using two M3x10 bolts and two M3 nuts.
 
@@ -83,7 +83,7 @@ Attach the endstop to it’s holder using two M3x10 bolts and two M3 nuts.
 
 ## Main structure
 
-### Step 1. Z motor subassembly
+### Z motor subassembly
 
 Attach the Z motor subassembly to the frame using two M3x20 bolts with washers and nuts.
 
@@ -91,7 +91,7 @@ Take into account that the rectangular window cutted in the frame (used to pass 
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/1_ia_1.gif)
 
-### Step 2. X motor subassembly
+### X motor subassembly
 
 Attach the X motor holder subassembly to the frame. First, place 4 M3 nuts in the Z motor holder printed part holes. Then, bolt the X motor subassembly with 4 M3x20 bolts.
 
@@ -99,7 +99,7 @@ Attach the X motor holder subassembly to the frame. First, place 4 M3 nuts in th
 
 ![Step 2.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/3_ia_1.gif)
 
-### Step 3. Smooth rods
+### Smooth rods
 
 Place the Z smooth rods (the longest, 365mm long) in their holders in the Z motor holder printed parts.
 
@@ -111,7 +111,7 @@ Place the lower smooth rod holders. For each smooth rod holder, one M3x20 bolt a
 
 ![Step 3.2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/5_ia_1.gif)
 
-### Step 4. YZ motor subassembly
+### YZ motor subassembly
 
 Use the shaft coupler to connect the threaded rod with the Z motor shaft. A small gap should be kept between the threaded rod and the shaft.
 
@@ -119,7 +119,7 @@ Place the nylon nut in the threaded rod and put the YZ carriage subassembly in p
 
 ![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_1/steps/6_ia_1.gif)
 
-### Step 5. Rod holders
+### Rod holders
 
 Place the upper smooth rod holders. For each smooth rod holder, one M3x20 bolt and M3 nut hold the smooth rod in place and two M3x20 bolts with washers and nuts attach it to the frame.
 
@@ -127,13 +127,13 @@ Place the upper smooth rod holders. For each smooth rod holder, one M3x20 bolt a
 
 ## Printer head subassembly
 
-### Step 1. Layer fan
+### Layer fan
 
 Attach the layer fan to the printer head printed part using two M3x20 bolts with washers and two M3 nuts.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/1_sa_printer_head.gif)
 
-### Step 2. Hotend and inductive sensor
+### Hotend and inductive sensor
 
 Place the inductive sensor in it’s hole and secure it in place with the two nuts included.
 
@@ -145,25 +145,25 @@ Secure the hotend using the probe holder and bolt it in place with two M3x20 bol
 
 ## Y axis
 
-### Step 1. Smooth rods
+### Smooth rods
 
 Put the Y axis smooth rods (280mm, the shortest) into the carriage linear bearings.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/1_ia_2.gif)
 
-### Step 2. Rear Y axis
+### Rear Y axis
 
 Place the Y axis rear end printed part in place. Secure it to the smooth rods with two M3x20 bolts and two nuts.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/2_ia_2.gif)
 
-### Step 3. Printer head
+### Printer head
 
 Secure the printer head subassembly to the smooth rods using two M3x20 bolts and two nuts.
 
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_2/steps/3_ia_2.gif)
 
-### Step 4. Belt
+### Belt
 
 Place the X axis timing belt using the images below as a reference:
 
@@ -181,25 +181,25 @@ Place the X axis timing belt using the images below as a reference:
 
 ## X axis
 
-### Step 1. Smooth rods
+### Smooth rods
 
 Put the X axis smooth rods (300mm, medium length, the only remaining rods) into the carriage linear bearings.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/1_ia_3.gif)
 
-### Step 2. Axis ends
+### Axis ends
 
 Place the X axis end printed parts into place and secure it to the smooth rods using two M3x20 bolts and two nuts for each one.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/2_ia_3.gif)
 
-### Step 3. Magnets
+### Magnets
 
 Place the magnets in its holes and bolt them to their M5 nuts.
 
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/3_ia_3.gif)
 
-### Step 4. Belt
+### Belt
 
 Place the X axis timing belt using the images below as a reference:
 
@@ -213,7 +213,7 @@ Place the X axis timing belt using the images below as a reference:
 
 ![Step 4.3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/ia_3/steps/4_ia_3_3.gif)
 
-### Step 5. Printing surface
+### Printing surface
 
 Put the printing surface in place, held by the magnets.
 
@@ -221,19 +221,19 @@ Put the printing surface in place, held by the magnets.
 
 ## PTSone extruder subassembly
 
-### Step 1. Drive gear
+### Drive gear
 
 Put the drive gear in the motor shaft and secure it using the two setscrews.
 
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/1_sa_ptsone.gif)
 
-### Step 2. Extruder body
+### Extruder body
 
 Bolt the extruder body to the motor using two M3x20 bolts with two washers and one M3x10 bolt.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/2_sa_ptsone.gif)
 
-### Step 3. Extruder arm
+### Extruder arm
 
 Assemble the extruder arm and bolt it to the motor.
 
@@ -242,7 +242,7 @@ Assemble the extruder arm and bolt it to the motor.
 
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_ptsone/steps/3_sa_ptsone.gif)
 
-### Step 4. Fitting and setscrew
+### Fitting and setscrew
 
 Bolt the setscrew using to adjust the extruder grip and the fitting for the hotend tube.
 
