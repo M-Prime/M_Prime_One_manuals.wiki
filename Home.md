@@ -6,7 +6,7 @@ The objective of the wiki is to offer markdown documentation of the M Prime One 
 
 The M Prime One manuals are:
 
-* M Prime One assembly manual
+* [M Prime One assembly manual](https://github.com/M-Prime/M_Prime_One_manuals/wiki/M-Prime-One-assembly-guide)
 * M Prime One wiring manual
 * M Prime One first print manual
 
