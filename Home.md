@@ -11,3 +11,5 @@ The M Prime One manuals are:
 * M Prime One first print manual. Soon.
 
 The rest of pages of this wiki are aimed at developers and organizations, to help them contribute to the project and adapt the files to their uses.
+
+This files can be used by any business, organization, developer... to create documentation for their own M Prime One printer or derivative product, always following the terms of the license they are published under, Creative Commons Attribution 4.0. That just means that you have to give proper attribution to us (M Prime - Diego Trapero) in your derivative works.
