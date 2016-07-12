@@ -127,7 +127,19 @@ Place the upper smooth rod holders. For each smooth rod holder, one M3x20 bolt a
 
 ## Printer head subassembly
 
+### Step 1. Layer fan
+
+Attach the layer fan to the printer head printed part using two M3x20 bolts with washers and two M3 nuts.
+
 ![Step 1](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/1_sa_printer_head.gif)
+
+### Step 2. Hotend and inductive sensor
+
+Place the inductive sensor in it’s hole and secure it in place with the two nuts included.
+
+You can buy the E3D lite6 hotend assembled in our store, if you buy it in kit and have to assemble yourself this is the official assembly guide: http://wiki.e3d-online.com/wiki/E3D-Lite6_Assembly.
+
+Secure the hotend using the probe holder and bolt it in place with two M3x20 bolts and two nuts.
 
 ![Step 2](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_printer_head/steps/2_sa_printer_head.gif)
 
