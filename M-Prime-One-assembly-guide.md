@@ -64,15 +64,21 @@ Assemble the bearings that will guide the X axis timing belt.
 
 ### Step 3. Y linear bearings
 
+Attach the 4 horizontal LM8UU linear bearings to the carriage using 6 zip ties.
+
 ![Step 3](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/4_sa_yz_carriage.gif)
 
 ### Step 4. Motor and belt pulleys
+
+Bolt the motor to the printed part using 4 M3x10 bolts. Attach the belt pulley to the motor shaft using the 2 setscrews. One of the setscrews should be tightened against the shaft flat surface so the pulley won’t move.
 
 ![Step 4](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/5_sa_yz_carriage.gif)
 
 ### Step 5. Endstop
 
-![Step 6](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/6_sa_yz_carriage.gif)
+Attach the endstop to it’s holder using two M3x10 bolts and two M3 nuts.
+
+![Step 5](https://github.com/M-Prime/M_Prime_One_manuals/blob/master/assembly_steps/sa_yz_carriage/steps/6_sa_yz_carriage.gif)
 
 
 ## `ia_1`- Main structure
